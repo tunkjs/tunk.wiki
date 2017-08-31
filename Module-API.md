@@ -29,11 +29,11 @@ const state = this.getState();
 // 相当于 
 const state = this.state;
 ```` 
-````
+````javascript
 // 从状态树中获得模块名为moduleName的模块的状态
 const otherModuleState = this.getState('moduleName');
 ```` 
-````
+````javascript
 const id = this.getState('moduleName.list.0.id');
 // 相当于
 const id = this.getState('moduleName').list[0].id;
