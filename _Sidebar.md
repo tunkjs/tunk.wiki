@@ -2,8 +2,8 @@
 * 基础API
 * * Tunk API
 * * [Module API](https://github.com/tunkjs/tunk/wiki/Module-API)
-* * * [methods](https://github.com/tunkjs/tunk/wiki/Module-API)
-* * * [decorators](https://github.com/tunkjs/tunk/wiki/Module-API)
+* * * [methods](https://github.com/tunkjs/tunk/wiki/Methods---Module-API)
+* * * [decorators](https://github.com/tunkjs/tunk/wiki/Decorators---Modules-API)
 
 * 高级API
 * * connect 
