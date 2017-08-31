@@ -48,13 +48,34 @@ this.dispatch({text:'hello tunk !'});
 // 发起其他模块的动作的执行，传递参数到执行的动作
 this.dispatch('moduleName.actionName', [param1, param2, ...]);
 ```` 
-#### 支持Promise async/await，发起的异步动作获取该动作return的状态数据，该状态数据已更新到应用状态树
+#### 支持 async/await，发起异步动作获取该动作return的状态数据，获得状态数据的时候该状态数据已更新到应用状态树
 ````JavaScript
 const list = await this.dispatch('moduleName.getListFromAjax');
 ````
+
 ## Decorators
 ### create
-构造并初始化模块，将模块类的方法重新封装
+构造并初始化模块，存储模块初始化状态数据，将模块及继承的方法重新封装，构造成tunk存储的模块对象
+````javascript
+@create
+class ModuleName{ constructor(){ this.state = { };}}
+@create({isolate: 'deep'})
+class ModuleName{ constructor(){ this.state = { };}}
+````
+> 由于uglifyjs压缩模块类名的尴尬，需要通过向create传入类名或者使用**[tunk-loader](https://github.com/tunkjs/tunk-loader)**在打包构建时避免丢失模块名
+````javascript
+@create('moduleName')
+class moduleName{ constructor(){ this.state = { };}}
+@create('moduleName2', {isolate: 'deep'})
+class moduleName2{ constructor(){ this.state = { };}}
+````
+#### 类型为对象的参数，可单独配置该模块的特性，目前仅支持配置模块数据的隔离模式，不同隔离模式有不同效率
+1. isolate:**deep** 该模块关联的状态树数据的存入及读取，都将拷贝整个对象，以隔离所有对象的引用关系
+2. isolate:**shallow** 存入及读取，仅改变对象指针，进行浅拷贝，此为默认的隔离模式
+3. isolate:**none** 不隔离，效率最高
+
+### action
+
 
 
 
