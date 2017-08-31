@@ -24,12 +24,20 @@ const list = this.state.list;
 ## Methods
 ### getState 
 ````JavaScript
+// 从状态树读取当前模块关联的所有状态数据 
 const state = this.getState(); 
-// 从状态树读取当前模块关联的所有状态数据 相当于 
+// 相当于 
 const state = this.state;
 ```` 
-* ````const otherModuleState = this.getState('moduleName');```` 从状态树中读取模块名为moduleName的模块的状态
-* ````const id = this.getState('moduleName.list.0.id');```` 相当于 ````const id = this.getState('moduleName').list[0].id;````
+````
+// 从状态树中获得模块名为moduleName的模块的状态
+const otherModuleState = this.getState('moduleName');
+```` 
+````
+const id = this.getState('moduleName.list.0.id');
+// 相当于
+const id = this.getState('moduleName').list[0].id;
+````
 
 ### dispatch 
 在动作中发起状态更新或动作执行
