@@ -54,7 +54,7 @@ const list = await this.dispatch('moduleName.requestList');
 ````
 
 ## Decorators
-### create
+### @create
 将所修饰的**类**及父类的方法重新封装，构造成为**状态管理模块**，处理模块初始化的状态数据
 ````javascript
 @create
@@ -78,7 +78,7 @@ class moduleName2{ constructor(){ this.state = { };}}
 2. isolate:**shallow** 存入及读取，仅改变对象指针，进行浅拷贝，此为默认的隔离模式
 3. isolate:**none** 不隔离 
 
-### action
+### @action
 定义类的方法为模块动作，同一模块内的动作可通过this.直接发起动作执行，也可通过this.dispatch发起动作
 ````javascript
 @create
@@ -113,6 +113,13 @@ class moduleName{
    }
 }
 ````
+
+### @watch
+
+
+
+
+
 
 
 
