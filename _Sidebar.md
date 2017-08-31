@@ -1,4 +1,4 @@
-* [简介](https://github.com/tunkjs/tunk)
+* [快速入门](https://github.com/tunkjs/tunk)
 * 引入
 * 基础API
 * * tunk api
