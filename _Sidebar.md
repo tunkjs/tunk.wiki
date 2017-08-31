@@ -2,8 +2,6 @@
 * 基础API
 * * Tunk API
 * * [Module API](https://github.com/tunkjs/tunk/wiki/Module-API)
-* * * [constructor](https://github.com/tunkjs/tunk/wiki/Module-API)
-* * * [state](https://github.com/tunkjs/tunk/wiki/Module-API)
 * * * [methods](https://github.com/tunkjs/tunk/wiki/Module-API)
 * * * [decorators](https://github.com/tunkjs/tunk/wiki/Module-API)
 
