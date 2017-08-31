@@ -32,7 +32,9 @@ const list = this.state.list;
 * ````this.dispatch(Object);```` 发布一个包含当前模块状态的对象更新到状态树种
 * ````this.dispatch('moduleName.actionName', [param1, param2, ...]);```` 发起其他模块的动作的执行，传递参数到执行的动作
 #### 支持Promise async/await，获取异步返回结果
-````const list = await this.dispatch('moduleName.getListFromAjax');````
+````JavaScript
+const list = await this.dispatch('moduleName.getListFromAjax');
+````
 ## Decorators
 ### create
 构造并初始化模块，将模块类的方法重新封装
