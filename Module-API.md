@@ -15,11 +15,8 @@ this.state = {
    }]
 };
 ````
-> 注意：初始化模块状态仅可以在constructor中进行，this.state不可二次赋值，否则将会报错，后续this.state仅起到读数据的作用
-````javascript
-const list = this.state.list;
-````
-> this.state 实际上不存储类的状态数据，都是读取应用状态树存储的数据
+#### 注意：初始化模块状态仅可以在constructor中进行，this.state不可二次赋值，否则将会报错，后续this.state仅起到读数据的作用
+#### this.state 实际上不存储类的状态数据，其读取的是应用状态树存储的数据
 
 ## Methods
 ### getState 
@@ -34,16 +31,24 @@ const state = this.state;
 const otherModuleState = this.getState('moduleName');
 ```` 
 ````javascript
+// 从状态树中获得一定路径深度的值
 const id = this.getState('moduleName.list.0.id');
 // 相当于
 const id = this.getState('moduleName').list[0].id;
+// 前者若某个节点为undefined或无值，都会返回undefined，而不会报错
 ````
 
 ### dispatch 
 在动作中发起状态更新或动作执行
-* ````this.dispatch(Object);```` 发布一个包含当前模块状态的对象更新到状态树种
-* ````this.dispatch('moduleName.actionName', [param1, param2, ...]);```` 发起其他模块的动作的执行，传递参数到执行的动作
-#### 支持Promise async/await，获取异步返回结果
+````JavaScript
+//发布一个包含当前模块状态的对象更新到状态树种
+this.dispatch({text:'hello tunk !'});
+```` 
+````JavaScript
+// 发起其他模块的动作的执行，传递参数到执行的动作
+this.dispatch('moduleName.actionName', [param1, param2, ...]);
+```` 
+#### 支持Promise async/await，发起的异步动作获取该动作return的状态数据，该状态数据已更新到应用状态树
 ````JavaScript
 const list = await this.dispatch('moduleName.getListFromAjax');
 ````
