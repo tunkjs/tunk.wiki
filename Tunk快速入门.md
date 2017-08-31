@@ -14,13 +14,6 @@ tunk的职责仅仅为动作驱动状态变更的简洁实现，本身并不包�
 tunk不限制使用数据请求插件，但我们也提供了支持Promise的 [tunk-request](https://github.com/tunkjs/tunk-request) 插件，该插件会自动生成相应全局请求状态的模块，[戳这里了解更多](https://github.com/tunkjs/tunk-request)
 
 
-## Wiki
-
-[Document](https://github.com/tunkjs/tunk/wiki)
-
-
-
-
 
 ## Usage
 ````shell
