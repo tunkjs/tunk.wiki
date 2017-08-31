@@ -20,7 +20,8 @@ const list = this.state.list;
 > this.state 实际上不存储类的状态数据，都是读取应用状态树存储的数据
 
 ## this.getState() [func]
-* const state = this.getState(); 从状态树读取当前模块关联的所有状态数据 相当于 const state = this.state;
+````const state = this.getState(); ````
+从状态树读取当前模块关联的所有状态数据 相当于 const state = this.state;
 * const otherModuleState = this.getState('moduleName'); 从状态树中读取模块名为moduleName的模块的状态
 * const id = this.getState('moduleName.list.0.id'); 相当于 const id = this.getState('moduleName').list[0].id;
 
