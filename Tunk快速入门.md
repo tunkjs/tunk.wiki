@@ -26,11 +26,12 @@ import './helloTunk';
  #### helloTunk.js
  ````javascript
  
-//编写一个状态管理模块   helloTunk.js  （状态管理模块实际不存储状态数据，仅起管理作用）
 import {create, action} from 'tunk';
 
-// 类名通常会被压缩因此需要给create修饰器传入模块名，可使用tunk-loader避免传入类名的繁琐
-@create('helloTunk') 
+// 由于类名通常会被压缩，因此需要给create修饰器传入模块名，如
+// @create('helloTunk')
+// 也可使用 [tunk-loader](https://github.com/tunkjs/tunk-loader/) 避免输入类名的繁琐
+@create
 class helloTunk {
     // 构造函数内初始化状态
     constructor(){ 
