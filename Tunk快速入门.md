@@ -30,7 +30,7 @@ import {create, action} from 'tunk';
 
 // 由于类名通常会被压缩，因此需要给create修饰器传入模块名，如
 // @create('helloTunk')
-// 也可使用 [tunk-loader](https://github.com/tunkjs/tunk-loader/) 避免输入类名的繁琐
+// 也可使用 tunk-loader 避免输入类名的繁琐
 @create
 class helloTunk {
     // 构造函数内初始化状态
