@@ -2,11 +2,11 @@
 
 ## 引入
 ````shell
-# tunk核心模块
+# tunk
 npm install -S tunk
-# 使用 VUE 配合开发
+# with vuejs
 npm install -S tunk-vue
-# 使用 REACT 配合开发
+# with reactjs 
 npm install -S tunk-react
 ````
 
