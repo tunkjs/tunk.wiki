@@ -4,9 +4,9 @@
 ````shell
 # tunk
 npm install -S tunk
-# with vuejs
+# vuejs
 npm install -S tunk-vue
-# with reactjs 
+# reactjs 
 npm install -S tunk-react
 ````
 
