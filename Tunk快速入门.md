@@ -103,7 +103,7 @@ class helloTunk {
 ````
 
 #### HelloVue.vue
-````vue
+````html
 //编写vue组件   HelloVue.vue
 <template>
     <button @click=“say(Date.now() % 4)”> saySomething </button>
