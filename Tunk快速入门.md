@@ -6,7 +6,7 @@
 npm install -S tunk
 # vuejs
 npm install -S tunk-vue
-# reactjs 
+# or reactjs
 npm install -S tunk-react
 ````
 
