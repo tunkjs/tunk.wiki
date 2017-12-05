@@ -121,10 +121,15 @@ export default {
     },  
     methods:{
         saySomething(){
-            // 通过dispatch方法发起未绑定的动作执行，该方法不支持获得动作执行结果
+            // 通过dispatch方法发起未绑定的动作执行
             // 动作执行完之后会将结果更新到应用状态树然后异步注入相应的组件
             this.dispatch('helloTunk.changeTextAsyc');    
        }
+       async saySomethingAgain(){
+            // 拿到结果之前，新的状态已经更新到store
+            const result = await this.dispatch('helloTunk.changeTextAsyc');    
+       }
+
    }
 }
 </script>
