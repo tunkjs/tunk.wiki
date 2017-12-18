@@ -18,7 +18,9 @@ npm install -S tunk-react
 import Vue from 'vue';
 import tunk from "tunk";
 import tunkVue from "tunk-vue";
-Vue.use([tunkVue]);
+
+tunk.use([tunkVue])
+Vue.use(tunk);
 // 引入状态管理模块即可完成状态管理模块的初始化
 import './helloTunk';
  ````
